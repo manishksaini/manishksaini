@@ -1,10 +1,14 @@
-- 👋 Hi, I’m @manishksaini
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+👋 Hi, I'm Manish Kumar Saini!
 
-<!---
-manishksaini/manishksaini is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+QA Engineer with 4+ years of experience at Samsung R&D Institute India.
+
+🔹 Manual & Mobile Application Testing  
+🔹 Python & Selenium WebDriver  
+🔹 Test Automation & Framework Development  
+🔹 Test Case Design & Execution  
+🔹 Defect Tracking & Log Analysis  
+🔹 Jira | PLM | Agile Methodology  
+
+🚀 Passionate about software quality, automation, and delivering reliable user experiences.
+
+📌 Currently enhancing my skills in Automation Testing, API Testing, and Playwright.
